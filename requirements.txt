@@ -1,0 +1,11 @@
+flask==3.0.3
+firebase-admin==6.5.0
+opencv-python==4.8.1.78
+mss==9.0.1
+pillow==10.2.0
+numpy==1.26.4
+psutil==5.9.8
+keyboard==0.13.5
+browser-cookie3==0.20.1
+requests==2.31.0
+gunicorn==21.2.0
